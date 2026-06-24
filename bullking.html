@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulking | Iron House GYM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo header.png" alt="Iron House GYM Logo" />
+      <h1>Iron House GYM</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="dashboard.php">Home</a></li>
+        <li><a href="member_check.php">Member</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.php">Contact</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero bulking-hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Bulking Phase</h1>
+      <p>Bangun massa otot & tingkatkan kekuatan dengan nutrisi dan latihan yang tepat.</p>
+      <button id="learn-more-btn" class="btn-primary" style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 17px;">Pelajari Lebih Lanjut</button>
+    </div>
+  </section>
+
+  <!-- Info Section (tersembunyi) -->
+  <section id="bulking-info" class="info-section hidden">
+    <h2 class="section-title">Apa Itu Bulking?</h2>
+    <p class="section-desc">
+      Bulking adalah fase di mana seseorang menambah berat badan secara sehat untuk meningkatkan massa otot. 
+      Kuncinya ada pada <strong>kalori surplus</strong> dan latihan beban yang konsisten.
+    </p>
+
+    <!-- 3 Card Grid bulking -->
+    <div class="card-grid">
+      <div class="card">
+        <img src="bullking 1.jpg" alt="Nutrition Plan">
+        <h3>Nutrisi Seimbang</h3>
+        <p>
+          Fokus pada makanan tinggi protein, karbohidrat kompleks, dan lemak sehat. 
+          Contoh: ayam, telur, nasi merah, oatmeal, dan alpukat.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="bullking 2.jpeg" alt="Workout Plan">
+        <h3>Program Latihan</h3>
+        <p>
+          Lakukan latihan beban berat 4–6 kali seminggu dengan fokus pada compound movement seperti squat dan deadlift.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="bullking 3.jpg" alt="Recovery">
+        <h3>Pemulihan Optimal</h3>
+        <p>
+          Tidur cukup (7–8 jam per malam) dan berikan waktu pemulihan antar sesi latihan agar otot bisa tumbuh maksimal.
+        </p>
+      </div>
+    </div>
+
+    <!-- Food Inspiration -->
+    <div class="food-section">
+      <h2 class="section-title">🍗 Inspirasi Makanan Bulking</h2>
+      <div class="food-grid">
+        <div class="food-card">
+          <img src="food bulking 1.png" alt="Nasi Ayam">
+          <div class="food-info">
+            <h4>Nasi + Dada Ayam</h4>
+            <p>Sumber protein & karbohidrat utama untuk pembentukan otot.</p>
+          </div>
+        </div>
+        <div class="food-card">
+          <img src="food bulking 2.jpeg" alt="Oatmeal Telur">
+          <div class="food-info">
+            <h4>Oatmeal + Telur</h4>
+            <p>Menu sarapan bergizi tinggi energi dan protein.</p>
+          </div>
+        </div>
+        <div class="food-card">
+          <img src="food bulking 3.jpeg" alt="Smoothie Pisang">
+          <div class="food-info">
+            <h4>Smoothie Pisang & Kacang</h4>
+            <p>Cemilan tinggi kalori untuk tambahan asupan harian.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tombol Kembali -->
+  <div class="back-button-container">
+    <a href="dashboard.php" class="back-button">Kembali ke Home</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-bottom">© <span id="year"></span> Iron House GYM. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

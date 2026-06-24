@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami | Iron House GYM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo header.png" alt="Iron House GYM Logo" />
+      <h1>Iron House GYM</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="dashboard.php">Home</a></li>
+        <li><a href="member_check.php">Member</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.php" class="active">Contact</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Tentang Iron House GYM</h1>
+      <p>Tempat belajar, berkembang, dan membangun tubuh sehat dari pemula hingga profesional.</p>
+    </div>
+  </section>
+
+<!-- About Content -->
+<section class="about-content">
+  <div class="about-card">
+    <h2>🏋️‍♂️ Rumah untuk Semua Pecinta GYM</h2>
+    <p>
+      <strong>Iron House GYM</strong> merupakan rumah bagi siapa pun yang ingin mengenal dunia kebugaran. 
+      Kami hadir untuk membantu <strong>pemula</strong> yang baru memulai perjalanan latihan, 
+      maupun mereka yang ingin memahami lebih dalam tentang alat gym, teknik latihan, 
+      dan pola hidup sehat yang berkelanjutan.
+    </p>
+
+    <p>Di website ini, kamu akan menemukan berbagai fitur menarik untuk mendukung perjalanan fitnessmu:</p>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <img src="alat 1.jpg" alt="Iron Blog">
+        <h3>Iron Blog</h3>
+        <p>Menyediakan pengetahuan tentang alat-alat gym, cara penggunaan, dan tips latihan efektif.</p>
+      </div>
+
+      <div class="feature-card">
+        <img src="food bulking 3.jpeg" alt="IronEats">
+        <h3>IronEats</h3>
+        <p>Rekomendasi menu sehat sesuai kebutuhan tubuh yang baik untuk bulking maupun cutting.</p>
+      </div>
+
+      <div class="feature-card">
+        <img src="logo header.png" alt="Membership">
+        <h3>Membership</h3>
+        <p>Daftarkan diri Anda sebagai member untuk mengakses fitur eksklusif, termasuk pemesanan kelas gym, tracking progress, dan benefit khusus member lainnya.</p>
+      </div>
+    </div> <!-- Tutup feature-grid DI SINI -->
+
+    <p>
+      <strong>Visi kami</strong> adalah menjadi platform edukatif dan inspiratif yang memudahkan siapa pun untuk mulai 
+      berolahraga dengan cara yang benar dan aman.  
+      <br>
+      <strong>Misi kami</strong> adalah menciptakan ruang belajar, berbagi, dan bertumbuh bersama di dunia fitness — 
+      agar setiap orang dapat mencapai versi terbaik dari dirinya.
+    </p>
+
+    <p class="quote">
+      "Iron House GYM — di sinilah perjalanan fitnessmu dimulai."
+    </p>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-bottom">© <span id="year"></span> Iron House GYM. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Tahun otomatis di footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

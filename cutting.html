@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cutting | Iron House GYM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo header.png" alt="Iron House GYM Logo" />
+      <h1>Iron House GYM</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="dashboard.php">Home</a></li>
+        <li><a href="member_check.php">Member</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.php" class="active">Contact</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero bulking-hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Cutting Phase</h1>
+      <p>Turunkan kadar lemak tubuh sambil mempertahankan otot dan performa maksimal.</p>
+      <button id="learn-more-btn" class="btn-primary">Pelajari Lebih Lanjut</button>
+    </div>
+  </section>
+
+  <!-- Info Section (tersembunyi) -->
+  <section id="bulking-info" class="info-section hidden">
+    <h2 class="section-title">Apa Itu Cutting?</h2>
+    <p class="section-desc">
+      Cutting adalah fase untuk menurunkan kadar lemak tubuh dengan tetap menjaga massa otot. 
+      Fokusnya ada pada <strong>defisit kalori</strong>, konsumsi protein tinggi, dan latihan beban yang konsisten.
+    </p>
+
+    <!-- 3 Card Grid cutting -->
+    <div class="card-grid">
+      <div class="card">
+        <img src="bullking 1.jpg" alt="Nutrition Plan">
+        <h3>Nutrisi Terkontrol</h3>
+        <p>
+          Utamakan makanan tinggi protein seperti dada ayam, ikan, telur, dan sayuran hijau.
+          Hindari gula berlebih dan makanan olahan.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="cutting 1.jpeg" alt="Workout Plan">
+        <h3>Latihan Efisien</h3>
+        <p>
+          Gabungkan latihan beban intensitas sedang dengan sesi kardio 3–5 kali seminggu untuk membakar lemak lebih cepat.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="bullking 3.jpg" alt="Recovery">
+        <h3>Pemulihan Tetap Penting</h3>
+        <p>
+          Walau sedang defisit kalori, tidur cukup dan manajemen stres sangat penting untuk menjaga hormon tetap seimbang.
+        </p>
+      </div>
+    </div>
+
+    <!-- Food Inspiration -->
+    <section class="food-section">
+      <h2 class="section-title">🥦 Inspirasi Makanan Cutting</h2>
+      <div class="food-grid">
+        <div class="food-card">
+          <img src="food cutting 1.jpeg" alt="Ayam dan Brokoli">
+          <div class="food-info">
+            <h4>Dada Ayam + Brokoli</h4>
+            <p>Kombinasi klasik rendah lemak dan tinggi protein untuk makan siang.</p>
+          </div>
+        </div>
+        <div class="food-card">
+          <img src="food bulking 2.jpeg" alt="Telur dan Oatmeal">
+          <div class="food-info">
+            <h4>Telur + Oatmeal</h4>
+            <p>Sarapan bergizi untuk energi tanpa lemak berlebih.</p>
+          </div>
+        </div>
+        <div class="food-card">
+          <img src="food cutting 2.jpeg" alt="Salad Tuna">
+          <div class="food-info">
+            <h4>Salad Tuna</h4>
+            <p>Menu ringan tinggi protein dan kaya serat untuk malam hari.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- Tombol Kembali -->
+      <div class="back-button-container">
+        <a href="dashboard.php" class="back-button">Kembali ke Home</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-bottom">© <span id="year"></span> Iron House GYM. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
